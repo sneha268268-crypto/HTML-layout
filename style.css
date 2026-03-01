@@ -1,40 +1,80 @@
 *{
   margin: 0px;
-  padding: 20px;
+  padding: 0px;
   box-sizing: border-box;
+ 
 }
 .container{
-  background-color: wheat;
+  background-color: white;
+  height: 100%;
+  width: 100%;
   padding: 20px;
-  margin: 20px;
-  
 }
 .header{
- background: royalblue;
- height: 100px;
- width:100%;
-}
-.main{
-  
-  height: 500px;
+  background-color:white;
+  height: 30px;
+  width: 900px;
   display: flex;
-  justify-content: space-around;
-  gap: 10px;
+  justify-content: space-between;
+  
+}
+.menu{
+  background-color: pink;
+  height: 200px;
+  width: 900px;
+  display: flex;
 }
 .aside{
-  background-color: skyblue;
-  width: 20%;
+  height: 100%;
+  width: 60%;
+  background-color: hotpink;
+  
 }
-.inbox{
-  background-color: silver;
-  width: 20%;
+.image-box{
+  height: 30px;
+  width: 50px;
+  background-color: deeppink;
+  display: flex;
+  justify-content: center;
 }
-.outbox{
-  background-color: sienna;
-  width: 59%;
+.common{
+  
+  height: 150px;
+  width: 96%;
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
 }
-.foater{
-  background-color: royalblue;
-  height: 100px;
-  width: 100%;
+.watch{
+  height: 100%;
+  background-color: orange;
+  width: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+.bag{
+  height: 100%;
+  width: 300px;
+  background-color: deeppink;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.shoes{
+  height: 100%;
+  width: 300px;
+  background-color: blue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+.a{
+  height: 30px;
+  width: 50px;
+  background-color: deeppink;
+  display: flex;
+  justify-content: flex-end;
 }
