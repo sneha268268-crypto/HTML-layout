@@ -1,0 +1,58 @@
+*{
+  margin: 10px;
+  padding: 20px;
+  box-sizing: border-box;
+  
+}
+.container{
+ background-color: hotpink;
+  height: 550px;
+  width: 100%;
+  padding: 20px
+  
+}
+.header{
+  background-color: salmon;
+  height: 15%;
+  text-align: center;
+}
+.main{
+  height: 65%;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  
+}
+.foater{
+  background-color: salmon;
+  height: 15%;
+}
+.aside{
+  height: 100%;
+  width: 40%;
+  background-color: white;
+  align-items: center;
+  text-align: center;
+  text-justify: center;
+  
+}
+.article{
+  height: 100%;
+ width: 70%;
+ background-color: wheat;
+ display: flex;
+ justify-content: center;
+ align-items: end;
+ 
+}
+.image-box{
+  background-color: red;
+  height: 50px;
+  width: 20%;
+  
+  
+}
+.image{
+  height: 20px;
+  width: 30px;
+}
