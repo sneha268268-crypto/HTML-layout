@@ -78,3 +78,29 @@
   display: flex;
   justify-content: flex-end;
 }
+.b{
+  
+  height: 400px;
+  width: 900px;
+  display: flex;
+  justify-content: space-around;
+  gap: 5px;
+}
+.c{
+ 
+  height: 100%;
+  width: 300px;
+border: solid;
+}
+.d{
+  
+  height: 100%;
+  width: 300px;
+  border: solid;
+}
+.e{
+  
+  height: 100%;
+  width: 300px;
+  border: solid;
+}
