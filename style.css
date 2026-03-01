@@ -36,6 +36,7 @@
   background-color: deeppink;
   display: flex;
   justify-content: center;
+  
 }
 .common{
   
@@ -84,7 +85,7 @@
   width: 900px;
   display: flex;
   justify-content: space-around;
-  gap: 5px;
+  gap: 20px;
 }
 .c{
  
@@ -103,4 +104,11 @@ border: solid;
   height: 100%;
   width: 300px;
   border: solid;
+}
+.image{
+  padding: 10px;
+  height: 100%;
+  width: 250px;
+  text-align: center;
+  justify-content: center;
 }
