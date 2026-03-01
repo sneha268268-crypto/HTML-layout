@@ -1,58 +1,40 @@
 *{
-  margin: 10px;
+  margin: 0px;
   padding: 20px;
   box-sizing: border-box;
-  
 }
 .container{
- background-color: hotpink;
-  height: 550px;
-  width: 100%;
-  padding: 20px
+  background-color: wheat;
+  padding: 20px;
+  margin: 20px;
   
 }
 .header{
-  background-color: salmon;
-  height: 15%;
-  text-align: center;
+ background: royalblue;
+ height: 100px;
+ width:100%;
 }
 .main{
-  height: 65%;
-  width: 100%;
+  
+  height: 500px;
   display: flex;
   justify-content: space-around;
-  
-}
-.foater{
-  background-color: salmon;
-  height: 15%;
+  gap: 10px;
 }
 .aside{
-  height: 100%;
-  width: 40%;
-  background-color: white;
-  align-items: center;
-  text-align: center;
-  text-justify: center;
-  
-}
-.article{
-  height: 100%;
- width: 70%;
- background-color: wheat;
- display: flex;
- justify-content: center;
- align-items: end;
- 
-}
-.image-box{
-  background-color: red;
-  height: 50px;
+  background-color: skyblue;
   width: 20%;
-  
-  
 }
-.image{
-  height: 20px;
-  width: 30px;
+.inbox{
+  background-color: silver;
+  width: 20%;
+}
+.outbox{
+  background-color: sienna;
+  width: 59%;
+}
+.foater{
+  background-color: royalblue;
+  height: 100px;
+  width: 100%;
 }
